@@ -1,8 +1,41 @@
+# Build artifacts
 target/
 bin/
 obj/
+dist/
+build/
+out/
+
+# Node & Frontend
 node_modules/
+.vite/
+
+# Python (Tier 3)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDEs & OS
 .idea/
+.vscode/
 .vs/
 *.iml
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# Secrets & local runtime files
 .env
+.env.local
+*.local
+secrets/
+*.pem
+uploads/
+logs/
+*.log
+
+# Local reference & scratch files (not part of repository history)
+All_cobmined readme.md
+docs/internal/
